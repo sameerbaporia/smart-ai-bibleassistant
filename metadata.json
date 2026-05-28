@@ -1,0 +1,6 @@
+{
+  "name": "GraceDaily",
+  "description": "A beautiful personal Bible verses companion with problem-focused search, bookmarks, favorites, and integrated daily prayer journal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
